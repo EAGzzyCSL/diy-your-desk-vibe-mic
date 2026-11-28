@@ -155,11 +155,9 @@
 
 ## 组装成功打个卡
 
-[![组装成功打卡人数](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FEAGzzyCSL%2Fdiy-your-desk-vibe-mic%2Fissues%2F1&query=%24.reactions%5B'%2B1'%5D&label=%E7%BB%84%E8%A3%85%E6%88%90%E5%8A%9F%E6%89%93%E5%8D%A1&suffix=%20%E4%BA%BA&color=FFF1DC&labelColor=F97316&style=for-the-badge)](https://github.com/EAGzzyCSL/diy-your-desk-vibe-mic/issues/1)
-
 如果你已经成功组装并用上了这套麦克风，欢迎给「组装成功打卡」Issue 点赞，让我们知道这套方案又帮助了一位使用者。也欢迎自愿分享你的成品照片。
 
-打卡入口：[组装成功打卡 🎉](https://github.com/EAGzzyCSL/diy-your-desk-vibe-mic/issues/1)
+打卡入口：[组装成功打卡 🎉](https://github.com/EAGzzyCSL/diy-your-desk-vibe-mic/issues/1)　[![组装成功打卡人数](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FEAGzzyCSL%2Fdiy-your-desk-vibe-mic%2Fissues%2F1&query=%24.reactions%5B'%2B1'%5D&label=%E2%9C%85%20%E7%BB%84%E8%A3%85%E6%88%90%E5%8A%9F%E6%89%93%E5%8D%A1&suffix=%20%E4%BA%BA&color=E0F2FE&labelColor=3B82F6&style=for-the-badge)](https://github.com/EAGzzyCSL/diy-your-desk-vibe-mic/issues/1)
 
 ## 开源许可
 
