@@ -1,11 +1,11 @@
-# DIY 一只适合工位的 Vibe Coding 麦克风
+# DIY 一支适合工位的 Vibe Coding 麦克风
 
 > [!WARNING]
 > 当前方案处于 Beta 测试阶段，请谨慎参考。
 
 ![Vibe Coding 工位麦克风 4:3 海报](images/poster.png)
 
-## 为什么我要 DIY 一只工位麦克风？
+## 为什么我要 DIY 一支工位麦克风？
 
 在公司工位上进行 Vibe Coding，需要频繁地通过语音与 AI 交流，但常见的麦克风都有一些不便：
 
