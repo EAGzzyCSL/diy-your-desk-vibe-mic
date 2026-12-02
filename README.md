@@ -1,7 +1,8 @@
 # DIY 一支适合工位的 Vibe Coding 麦克风
 
-> [!WARNING]
-> 当前方案处于 Beta 测试阶段，请谨慎参考。
+这套方案已由朋友按教程组装并测试成功。
+
+[![组装成功打卡人数](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FEAGzzyCSL%2Fdiy-your-desk-vibe-mic%2Fissues%2F1&query=%24.reactions%5B'%2B1'%5D&label=%E2%9C%85%20%E7%BB%84%E8%A3%85%E6%88%90%E5%8A%9F%E6%89%93%E5%8D%A1&suffix=%20%E4%BA%BA&color=E0F2FE&labelColor=3B82F6&style=for-the-badge)](https://github.com/EAGzzyCSL/diy-your-desk-vibe-mic/issues/1)
 
 ![Vibe Coding 工位麦克风 4:3 海报](images/poster.png)
 
