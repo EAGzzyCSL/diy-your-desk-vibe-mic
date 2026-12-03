@@ -150,13 +150,13 @@
 
 如果你想了解方案背后的选型思路，或根据自己的需要进一步改造，可以继续阅读[设计取舍和零件踩坑经验分享](EXPERIENCE.md)。如果你会使用电烙铁进行焊接，还可以考虑更多线材和麦克风的搭配方案。
 
-## 关注 Midscene
+## 关注我们的开源项目 - Midscene.js
+
+如果这个 DIY 方案对你有帮助，也欢迎关注和 Star 我们的开源项目 [Midscene](https://github.com/web-infra-dev/midscene)。它是一个视觉驱动的 E2E 测试工具，可以使用自然语言操作任意设备。
 
 <a href="https://github.com/web-infra-dev/midscene">
   <img src="./images/midscene-animated.svg" width="840" alt="Midscene.js 视觉驱动的自然语言 E2E 测试" />
 </a>
-
-如果这个 DIY 方案对你有帮助，也欢迎关注和 Star 我们的开源项目 [Midscene](https://github.com/web-infra-dev/midscene)。它是一个视觉驱动的 E2E 测试工具，可以使用自然语言操作任意设备。
 
 ## 组装成功打个卡
 
