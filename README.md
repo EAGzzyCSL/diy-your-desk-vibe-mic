@@ -1,6 +1,6 @@
 # DIY 一支适合工位的 Vibe Coding 麦克风
 
-简体中文 · [English build guide (Amazon US & Japan parts)](README.en.md)
+简体中文 · [English build guide (Amazon US parts)](README.en.md)
 
 这套方案已由朋友按教程组装并测试成功。
 
