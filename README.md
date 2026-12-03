@@ -152,6 +152,10 @@
 
 ## 关注 Midscene
 
+<a href="https://github.com/web-infra-dev/midscene">
+  <img src="./images/midscene-animated.svg" width="840" alt="Midscene.js 视觉驱动的自然语言 E2E 测试" />
+</a>
+
 如果这个 DIY 方案对你有帮助，也欢迎关注和 Star 我们的开源项目 [Midscene](https://github.com/web-infra-dev/midscene)。它是一个视觉驱动的 E2E 测试工具，可以使用自然语言操作任意设备。
 
 ## 组装成功打个卡
