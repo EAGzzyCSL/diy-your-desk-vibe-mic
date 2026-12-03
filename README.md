@@ -166,30 +166,30 @@
 
 [![组装成功打卡人数](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FEAGzzyCSL%2Fdiy-your-desk-vibe-mic%2Fissues%2F1&query=%24.reactions%5B'%2B1'%5D&label=%E2%9C%85%20%E7%BB%84%E8%A3%85%E6%88%90%E5%8A%9F%E6%89%93%E5%8D%A1&suffix=%20%E4%BA%BA&color=E0F2FE&labelColor=3B82F6&style=for-the-badge)](https://github.com/EAGzzyCSL/diy-your-desk-vibe-mic/issues/1)
 
-## 番外：一些脑洞大开的方向
+## 番外：一些更进一步的方向
 
-### Vibe Coding 口渴了怎么办？
+### Vibe Coding 说话太多口渴了怎么办？
 
-可以考虑再购买一套桌边夹具和鹅颈管，通过输液软管连接座位下的饮水桶，将吸水口固定在嘴边。
+可以考虑再购买一套桌边夹具和鹅颈管，通过输液软管连接座位下的饮水桶，再将吸水口固定在嘴边。这样就可以随时 Vibe，随时补水。
 
 <img src="./images/water-bucket.jpg" width="540" alt="脑洞示意：鹅颈管旁增加吸水口，通过软管连接桌下饮水桶" />
 
-输液软管有外径 3 毫米的款式，尺寸上有望穿过本方案内径约 4 毫米的鹅颈管（[规格参考](https://qmi-europe.com/products/infusion-therapy/extension-lines/)）。
+输液软管有外径 3 毫米的款式，尺寸上有望穿过本方案内径约 4 毫米的鹅颈管。
 
-假设坐姿时嘴部离地约 110 厘米，桶内水面离地约 40 厘米，两者高度差为 70 厘米，仅克服这个高度差需要约 6.9 千帕的负压。[已有吸管饮水研究](https://www.mdpi.com/2694-2526/39/1/4)测得，不同条件下的平均吮吸负压约为 4～10 千帕。因此，仅就提升高度所需的负压而言，处于研究测得的范围内。
+假设坐姿时嘴部离地约 110 厘米，桶内水面离地约 40 厘米，两者高度差为 70 厘米，克服这个高度差需要约 6.9 千帕的负压。已有吸管饮水研究测得，不同条件下的平均吮吸负压约为 4～10 千帕。因此，在上述坐姿和水位条件下，从桶中吸水具备理论可行性。
 
-目前该方案尚未经过实际验证，仅供参考。配图为 AI 生成的脑洞示意。
+目前该方案尚未经过实际验证，仅供参考。
 
 ### 饿了怎么办？
 
-可以参考上述方案，在座位下配备粥桶或奶茶桶，将工位的补给范围从饮水扩展到用餐。
+可以参考上述方案，在座位下配备粥桶或奶茶桶。
 
 <p>
   <img src="./images/congee-bucket.jpg" width="48%" alt="脑洞示意：桌下粥桶，标签为仅限当日食用" />
   <img src="./images/milk-tea-bucket.jpg" width="48%" alt="脑洞示意：桌下珍珠奶茶桶，标签为仅限当日食用" />
 </p>
 
-目前该方案尚未经过实际验证，仅供参考。配图为 AI 生成的脑洞示意。
+目前该方案尚未经过实际验证，仅供参考。
 
 ## 开源许可
 
