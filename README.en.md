@@ -16,13 +16,15 @@ Links go directly to Amazon US. For other countries, use the model names and dim
 
 | Part | Amazon US example | What to check |
 | --- | --- | --- |
-| 1 desk clamp | [EISCO multipurpose table clamp](https://www.amazon.com/dp/B07GC5WG23) | The jaws open to 65 mm (2.55 in). The separate rod holder takes rods up to 16 mm. Check that its screw grips the 10 mm tube and leaves the bottom clear for the cable. |
+| 1 desk clamp | [9.Solutions Python Double Clamp, 9.VP5081D](https://www.amazon.com/dp/B018494YE6) | Two rotating, side-opening jaws with a published range of 0–50 mm. One grips the desk edge (measure its full thickness, including any lip). The other closes around the 10 mm tube body and leaves the threaded end below it. [Manufacturer specifications and photos](https://us-9.solutions/python-double-clamp.html) |
 | 1 hollow gooseneck | [PATIKIL 400 mm (15.7 in) gooseneck](https://www.amazon.com/dp/B0BCZ7JVND) | The tube has a 10 mm outer diameter and M10 threaded ends. The clamp grips the tube body. The original build used an unthreaded 8 mm tube with a bore of about 4 mm. Before ordering, confirm the narrowest bore, including at the threaded ends, is wider than the pigtail jacket. The listing omits that dimension. |
 | 1 microphone head | [3.5 mm CTIA four-pole mini microphone](https://www.amazon.com/dp/B0HF538V12) | Choose the four-contact smartphone/headset version (three insulating bands on the plug). It needs a headset jack with microphone input. |
 | 1 female socket with bare-ended cable | [3.5 mm four-pole female pigtail, 50 cm (1.6 ft)](https://www.amazon.com/dp/B0CYX17D9S) | The four 26 AWG wires feed down the tube. This length leaves roughly 10 cm (4 in) below a 40 cm arm. Common 25–30 cm repair leads are too short. |
 | 1 solderless male plug | [3.5 mm TRRS plug with four screw terminals](https://www.amazon.com/dp/B07V4W6RGY) | This plug takes 16–26 AWG wire, including the fine wires on the linked pigtail. The plug is built into the terminal block. |
 | 1 headset extension for under-desk routing | [KabelDirekt 6 ft (1.8 m) headset extension](https://www.amazon.com/dp/B00RXNUXGS) | The extension carries all four contacts, including the mic. Choose a length that reaches your computer from the clamp. Skip it if your headset input is within reach of the short pigtail. |
 | 1 small flat-blade screwdriver | [Wiha 2.5 mm slotted screwdriver](https://www.amazon.com/dp/B001ID8Z0U) | Use one you own if its tip fits the terminal screws. |
+
+**If you reuse a clamp with a rod hole**, measure the smallest clear opening with the locking screw backed out. It must be wider than the widest part that will pass through, including any fixed collar or shoulder. Remove any detachable nut first and slide grommets into place afterwards. Then check that the screw reaches the narrower tube body and holds it with the bottom open for the cable. The author’s roughly 13 mm hole blocked a 13.2 mm tube, and some batches of the original clamp had screws too short to grip the 8 mm tube. [Original build notes](EXPERIENCE.md)
 
 ### Optional parts
 
@@ -31,8 +33,8 @@ Links go directly to Amazon US. For other countries, use the model names and dim
 
 ## Assembly
 
-1. **Check the fit.** Measure the desk edge, including any lip underneath. Straighten the tube and try the bare end of the pigtail through it. The whole jacket should slide freely. If it catches, use the headset extension instead. Plug the mic straight into the headset extension, secure its socket at the top and tie the extension loosely along the outside. With this routing, skip the terminal wiring and go straight to the microphone test.
-2. **Mount the tube and feed the cable.** If using grommets, slide them over the tube first. Fit the tube in the clamp's rod holder with the desk screw facing down. Leave the lower end exposed. Feed the bare wires in from the top, leaving the female socket at the microphone end. Attach the terminal block only after the wires emerge below the clamp.
+1. **Fit the clamp and tube first.** Attach one jaw to a flat section of the desk edge, up to 50 mm thick. Turn the other jaw so the arm can stand upright. Place the straight lower tube body into the open jaw from the side, keeping the thread, nut and cable outlet below it. Snug the jaw without flattening the hollow tube. Bend the arm to your working position and check that the tube neither slides nor rotates in the jaw.
+2. **Feed the cable.** Straighten the arm and feed the bare wires from the top. The widest part of the cable jacket must slide through both end fittings and emerge below the clamp. The 26 AWG size describes a conductor inside the cable. For a pre-purchase fit check, ask for the jacket’s outside diameter and the tube’s smallest clear bore. If the cable catches, secure the extension socket at the top and run the extension along the outside, leaving slack at bends. You can then skip the terminal wiring. For internal routing, leave the female socket at the top and fit the screw-terminal plug only after the bare wires emerge.
 
    ![Original build showing the socket at the top and free wires at the bottom](images/cable-threading.png)
 
@@ -43,7 +45,7 @@ Links go directly to Amazon US. For other countries, use the model names and dim
    Tighten each screw, check that no strand touches the next terminal, and gently tug each wire.
 
 4. **Test the microphone.** Plug the mic into the socket and the completed cable into the headset input or USB adapter, using the extension for reach. Select the external input in the system sound settings and in your dictation app. Speak softly into the mic from your usual sitting position and record a short phrase. If the input meter stays still, test the mic directly in the same port or adapter. If it works directly, check the extension and the four connections, especially ground and microphone.
-5. **Position it and secure the cable.** Tighten the clamp onto the desk with the clamping screw underneath. Adjust the tube until it holds the mic near your mouth without obstructing your screen. Secure the female socket at the top of the tube. Under the desk, anchor the cable on both sides of the terminal connection so the fine wires carry no load. Leave enough slack to bend the arm, then route the remaining cable to your computer.
+5. **Position it and secure the cable.** Adjust the tube until it holds the mic near your mouth without obstructing your screen. Check that both jaws hold their position with the mic installed. Secure the female socket at the top of the tube. Under the desk, anchor the cable on both sides of the terminal connection so the fine wires carry no load. Leave enough slack to bend the arm, then route the remaining cable to your computer.
 
    ![Cable jackets tied together to take tension off the screw terminals](images/cable-tie.png)
 
